@@ -1,0 +1,926 @@
+2026-05-13 22:06:35,642 INFO 🚀 APP STARTED
+2026-05-13 22:06:35,642 INFO 📰 WAITING FOR NEWS...
+2026-05-13 22:06:35,642 INFO 🚀 Workers started
+2026-05-13 22:06:35,642 INFO ⚠️ LOOP ERROR: 'builtin_function_or_method' object has no attribute 'strftime'
+2026-05-13 22:06:35,642 ERROR CRASH: 'builtin_function_or_method' object has no attribute 'sleep'
+2026-05-13 22:09:04,084 INFO 🚀 APP STARTED
+2026-05-13 22:09:04,084 INFO 📰 WAITING FOR NEWS...
+2026-05-13 22:09:04,084 INFO 🚀 Workers started
+2026-05-13 22:09:04,084 INFO 
+🔄 Checking for news... (22:09:04)
+2026-05-13 22:09:07,993 INFO ❌ SAVE ERROR: 0
+2026-05-13 22:09:08,796 INFO ❌ SAVE ERROR: 0
+2026-05-13 22:09:08,796 INFO ✅ Added 2 articles.
+2026-05-13 22:09:58,514 INFO 🛑 Stopped manually
+2026-05-13 22:13:23,864 INFO 🚀 APP STARTED
+2026-05-13 22:13:23,864 INFO 📰 WAITING FOR NEWS...
+2026-05-13 22:13:23,864 INFO 🚀 Workers started
+2026-05-13 22:13:23,864 INFO 
+🔄 Checking for news... (22:13:23)
+2026-05-13 22:13:28,424 INFO 😴 No new updates.
+2026-05-13 22:15:04,696 INFO 🛑 Stopped manually
+2026-05-13 22:19:35,429 INFO 🚀 APP STARTED
+2026-05-13 22:19:35,429 INFO 📰 WAITING FOR NEWS...
+2026-05-13 22:19:35,444 INFO 🚀 Workers started
+2026-05-13 22:19:35,444 INFO 
+🔄 Checking for news... (22:19:35)
+2026-05-13 22:19:40,960 INFO ✅ Added 2 articles.
+2026-05-13 22:19:46,537 INFO 🛑 Stopped manually
+2026-05-13 22:22:12,842 INFO 🚀 APP STARTED
+2026-05-13 22:22:12,842 INFO 📰 WAITING FOR NEWS...
+2026-05-13 22:22:12,842 INFO 🚀 Workers started
+2026-05-13 22:22:12,842 INFO 
+🔄 Checking for news... (22:22:12)
+2026-05-13 22:22:16,481 INFO ❌ SAVE ERROR: 'article_id'
+2026-05-13 22:22:16,481 INFO ✅ Added 1 articles.
+2026-05-13 22:23:17,099 INFO 🛑 Stopped manually
+2026-05-13 22:27:00,225 INFO 🚀 APP STARTED
+2026-05-13 22:27:00,225 INFO 📰 WAITING FOR NEWS...
+2026-05-13 22:27:00,225 INFO 🚀 Workers started
+2026-05-13 22:27:00,225 INFO 
+🔄 Checking for news... (22:27:00)
+2026-05-13 22:27:06,231 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:27:06,231 INFO TITLE: مفتى بولندا: الاعتداءات الإيرانية على الإمارات جريمة في حق قيم الإسلام وتعاليمه
+2026-05-13 22:27:07,937 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_221.jpg "HTTP/2 200 OK"
+2026-05-13 22:27:08,716 INFO ❌ SAVE ERROR: column "image_url" of relation "news_queue" does not exist
+LINE 3:                 SET image_url = 'https://repafiiglsvnqtevlwy...
+                            ^
+
+2026-05-13 22:27:08,744 INFO ✅ Added 1 articles.
+2026-05-13 22:27:12,952 INFO PRIORITY POST SENT: مفتى بولندا: الاعتداءات الإيرانية على الإمارات جريمة في حق قيم الإسلام وتعاليمه
+2026-05-13 22:27:23,970 INFO 🛑 Stopped manually
+2026-05-13 22:38:11,636 INFO 🚀 APP STARTED
+2026-05-13 22:38:11,636 INFO 📰 WAITING FOR NEWS...
+2026-05-13 22:38:11,636 INFO 🚀 Workers started
+2026-05-13 22:38:11,636 INFO 
+🔄 Checking for news... (22:38:11)
+2026-05-13 22:38:15,334 INFO 😴 No new updates.
+2026-05-13 22:38:44,057 INFO 🛑 Stopped manually
+2026-05-13 22:38:51,357 INFO 🚀 APP STARTED
+2026-05-13 22:38:51,357 INFO 📰 WAITING FOR NEWS...
+2026-05-13 22:38:51,357 INFO 🚀 Workers started
+2026-05-13 22:38:51,373 INFO 
+🔄 Checking for news... (22:38:51)
+2026-05-13 22:38:55,784 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:38:55,784 INFO TITLE: 25 ميدالية للاعبي "نادي الإمارات" لألعاب القوى ببطولة الإمارات
+2026-05-13 22:38:55,784 INFO CATEGORY DEBUG: رياضة
+2026-05-13 22:38:57,502 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_222.jpg "HTTP/2 200 OK"
+2026-05-13 22:38:58,272 INFO PRIORITY POST SENT: 25 ميدالية للاعبي "نادي الإمارات" لألعاب القوى ببطولة الإمارات
+2026-05-13 22:38:59,827 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:38:59,827 INFO TITLE: نهيان بن زايد يكرِّم عدداً من المواطنين والمقيمين في الدولة على أدائهم المتميز في ماراثونَي بوسطن ولندن
+2026-05-13 22:38:59,827 INFO CATEGORY DEBUG: عام
+2026-05-13 22:39:01,148 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_223.jpg "HTTP/2 200 OK"
+2026-05-13 22:39:01,882 INFO ✅ Added 2 articles.
+2026-05-13 22:40:21,893 INFO 
+🔄 Checking for news... (22:40:21)
+2026-05-13 22:40:49,969 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:40:49,969 INFO TITLE: الاتحاد الأوروبي يجدد دعوته لإعادة فتح مضيق هرمز ووقف التصعيد
+2026-05-13 22:40:49,969 INFO CATEGORY DEBUG: سياسة
+2026-05-13 22:40:51,309 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_224.jpg "HTTP/2 200 OK"
+2026-05-13 22:40:53,585 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:40:53,585 INFO TITLE: مفتى بولندا: الاعتداءات الإيرانية على الإمارات جريمة في حق قيم الإسلام وتعاليمه
+2026-05-13 22:40:53,585 INFO CATEGORY DEBUG: سياسة
+2026-05-13 22:40:55,104 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_225.jpg "HTTP/2 200 OK"
+2026-05-13 22:40:57,382 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:40:57,382 INFO TITLE: رابطة العالم الإسلامي تدين استهداف الإمارات وقطر والكويت
+2026-05-13 22:40:57,382 INFO CATEGORY DEBUG: عام
+2026-05-13 22:40:58,328 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_226.jpg "HTTP/2 200 OK"
+2026-05-13 22:41:00,721 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:41:00,721 INFO TITLE: أمين الجامعة العربية يدين استهداف الكويت والإمارات والمياه الإقليمية لقطر ويؤكد تضامنه مع البحرين
+2026-05-13 22:41:00,721 INFO CATEGORY DEBUG: سياسة
+2026-05-13 22:41:01,804 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_227.jpg "HTTP/2 200 OK"
+2026-05-13 22:41:04,116 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:41:04,116 INFO TITLE: سعود بن صقر يشهد حفل عقد قران سالم بن سلطان بن حميد القاسمي
+2026-05-13 22:41:04,116 INFO CATEGORY DEBUG: فن
+2026-05-13 22:41:05,898 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_228.jpg "HTTP/2 200 OK"
+2026-05-13 22:41:08,201 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:41:08,201 INFO TITLE: رئيس الدولة وأمير قطر يبحثان خلال اتصال هاتفي العلاقات الأخوية والتطورات الإقليمية
+2026-05-13 22:41:08,201 INFO CATEGORY DEBUG: سياسة
+2026-05-13 22:41:08,838 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_229.jpg "HTTP/2 200 OK"
+2026-05-13 22:41:11,078 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:41:11,078 INFO TITLE: مجلس التعليم والتنمية البشرية والمجتمع وأعضاؤه يشيدون بتكريم مريم بنت محمد بن زايد بجائزة الشخصية التربوية الاعتبارية
+2026-05-13 22:41:11,078 INFO CATEGORY DEBUG: عام
+2026-05-13 22:41:12,308 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_230.jpg "HTTP/2 200 OK"
+2026-05-13 22:41:15,053 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:41:15,053 INFO TITLE: السعودية تدين بأشد العبارات الاعتداءات الإيرانية على المنشآت المدنية والاقتصادية في الإمارات
+2026-05-13 22:41:15,053 INFO CATEGORY DEBUG: سياسة
+2026-05-13 22:41:16,269 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_231.jpg "HTTP/2 200 OK"
+2026-05-13 22:41:18,831 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:41:18,843 INFO TITLE: وزارة الخارجية السعودية تعرب عن إدانة المملكة واستنكارها بأشد العبارات للاستهداف الإيراني لمنشآت مدنية واقتصادية في دولة الإمارات
+2026-05-13 22:41:18,843 INFO CATEGORY DEBUG: عام
+2026-05-13 22:41:19,781 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_232.jpg "HTTP/2 200 OK"
+2026-05-13 22:41:22,131 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:41:22,131 INFO TITLE: السعودية تدين وتستنكر المخطط الإرهابي الذي استهدف المساس بالوحدة الوطنية والاستقرار في الإمارات
+2026-05-13 22:41:22,131 INFO CATEGORY DEBUG: عام
+2026-05-13 22:41:22,989 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_233.jpg "HTTP/2 200 OK"
+2026-05-13 22:41:25,412 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:41:25,412 INFO TITLE: السيسي وماكرون يشددان على تثبيت وقف حرب غزة واحتواء التصعيد الإقليمي
+2026-05-13 22:41:25,412 INFO CATEGORY DEBUG: سياسة
+2026-05-13 22:41:27,037 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_234.jpg "HTTP/2 200 OK"
+2026-05-13 22:41:29,261 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:41:29,261 INFO TITLE: مصر تدين الاعتداءات الإيرانية على الإمارات وتؤكد تضامنها الكامل معها
+2026-05-13 22:41:29,261 INFO CATEGORY DEBUG: سياسة
+2026-05-13 22:41:30,496 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_235.jpg "HTTP/2 200 OK"
+2026-05-13 22:41:32,705 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:41:32,705 INFO TITLE: أدان خلاله الاعتداءات الإيرانية الإرهابية ضد الإمارات.. رئيس الدولة يتلقى اتصالاً هاتفياً من الرئيس المصري
+2026-05-13 22:41:32,705 INFO CATEGORY DEBUG: سياسة
+2026-05-13 22:41:33,775 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_236.jpg "HTTP/2 200 OK"
+2026-05-13 22:41:36,052 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:41:36,052 INFO TITLE: البحرين تُدين استمرار الاعتداءات الإيرانية السافرة على دولة الإمارات
+2026-05-13 22:41:36,052 INFO CATEGORY DEBUG: سياسة
+2026-05-13 22:41:37,145 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_237.jpg "HTTP/2 200 OK"
+2026-05-13 22:41:39,402 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:41:39,402 INFO TITLE: تأسيس مشروع لإنتاج السيارات الكهربائية وخلايا البطاريات بسلطنة عمان
+2026-05-13 22:41:39,402 INFO CATEGORY DEBUG: اجتماعية
+2026-05-13 22:41:40,646 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_238.jpg "HTTP/2 200 OK"
+2026-05-13 22:41:42,997 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:41:42,997 INFO TITLE: أمين عام مجلس التعاون يدين بأشد العبارات الهجمات الإيرانية الآثمة على الإمارات والكويت
+2026-05-13 22:41:42,997 INFO CATEGORY DEBUG: سياسة
+2026-05-13 22:41:44,411 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_239.jpg "HTTP/2 200 OK"
+2026-05-13 22:41:46,731 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:41:46,731 INFO TITLE: رئيس البرلمان العربي يدين تسلل عناصر من الحرس الثوري الإيراني إلى جزيرة بوبيان الكويتية
+2026-05-13 22:41:46,731 INFO CATEGORY DEBUG: عام
+2026-05-13 22:41:47,701 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_240.jpg "HTTP/2 200 OK"
+2026-05-13 22:41:52,779 INFO 🚀 APP STARTED
+2026-05-13 22:41:52,779 INFO 📰 WAITING FOR NEWS...
+2026-05-13 22:41:52,779 INFO 🚀 Workers started
+2026-05-13 22:41:52,779 INFO 
+🔄 Checking for news... (22:41:52)
+2026-05-13 22:41:57,268 INFO 😴 No new updates.
+2026-05-13 22:41:59,818 INFO PRIORITY POST SENT: أدان خلاله الاعتداءات الإيرانية الإرهابية ضد الإمارات.. رئيس الدولة يتلقى اتصالاً هاتفياً من الرئيس المصري
+2026-05-13 22:43:43,282 INFO 
+🔄 Checking for news... (22:43:43)
+2026-05-13 22:44:15,951 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:44:15,951 INFO TITLE: رئيس البرلمان العربي يدين اختطاف ناقلة نفط على متنها عدد من البحارة المصريين
+2026-05-13 22:44:15,951 INFO CATEGORY DEBUG: عام
+2026-05-13 22:44:15,951 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:44:17,674 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_242.jpg "HTTP/2 200 OK"
+2026-05-13 22:44:19,916 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:44:19,916 INFO TITLE: النمسا.. تسارع وتيرة التحول الرقمي في القطاع القانوني
+2026-05-13 22:44:19,916 INFO CATEGORY DEBUG: اجتماعية
+2026-05-13 22:44:19,916 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:44:21,166 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_243.jpg "HTTP/2 200 OK"
+2026-05-13 22:44:23,460 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:44:23,460 INFO TITLE: النرويج تنضم لبرنامج دعم الصناعات الدفاعية الأوروبية
+2026-05-13 22:44:23,460 INFO CATEGORY DEBUG: عام
+2026-05-13 22:44:23,460 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:44:25,188 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_244.jpg "HTTP/2 200 OK"
+2026-05-13 22:44:27,474 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:44:27,474 INFO TITLE: تحطم طائرة تدريب أميركية ونجاة الطيارين
+2026-05-13 22:44:27,474 INFO CATEGORY DEBUG: سياسة
+2026-05-13 22:44:27,474 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:44:29,434 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_245.jpg "HTTP/2 200 OK"
+2026-05-13 22:44:31,764 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:44:31,764 INFO TITLE: «أديس 2026».. مدينة مصدر تستعرض مشروع «M19»
+2026-05-13 22:44:31,764 INFO CATEGORY DEBUG: اجتماعية
+2026-05-13 22:44:31,764 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:44:32,600 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_246.jpg "HTTP/2 200 OK"
+2026-05-13 22:44:34,875 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:44:34,875 INFO TITLE: «العين» لإدارة الأصول تبدأ أعمال البناء في «فورسيزونز برايفت ريزيدنسز أبوظبي»
+2026-05-13 22:44:34,875 INFO CATEGORY DEBUG: عام
+2026-05-13 22:44:34,875 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:44:36,198 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_247.jpg "HTTP/2 200 OK"
+2026-05-13 22:44:38,497 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:44:38,497 INFO TITLE: «بارتنرز كابيتال» تختار أبوظبي مقراً جديداً لتوسّعها العالمي
+2026-05-13 22:44:38,497 INFO CATEGORY DEBUG: عام
+2026-05-13 22:44:38,497 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:44:39,518 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_248.jpg "HTTP/2 200 OK"
+2026-05-13 22:44:41,839 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:44:41,839 INFO TITLE: 38 % نمواً في عدد القضايا لدى «أبوظبي الدولي للتحكيم»
+2026-05-13 22:44:41,839 INFO CATEGORY DEBUG: عام
+2026-05-13 22:44:41,839 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:44:42,721 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_249.jpg "HTTP/2 200 OK"
+2026-05-13 22:44:44,961 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:44:44,961 INFO TITLE: اتحاد مصارف الإمارات يسعى للحصول على تمثيل للدولة في مجلس إدارة «سويفت»
+2026-05-13 22:44:44,961 INFO CATEGORY DEBUG: عام
+2026-05-13 22:44:44,961 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:44:46,119 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_250.jpg "HTTP/2 200 OK"
+2026-05-13 22:44:48,398 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:44:48,398 INFO TITLE: «مركز التخطيط العمراني» يستعرض حلولاً ذكية للمشهد الحضري بأبوظبي خلال «أديس 2026»
+2026-05-13 22:44:48,398 INFO CATEGORY DEBUG: عام
+2026-05-13 22:44:48,398 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:44:49,833 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_251.jpg "HTTP/2 200 OK"
+2026-05-13 22:44:52,072 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:44:52,072 INFO TITLE: ذياب بن محمد بن زايد يُكرِّم فِرق عمل ألعاب الماسترز أبوظبي 2026 ويوجّه بإقامة «ألعاب الماسترز الإماراتية» سنوياً
+2026-05-13 22:44:52,072 INFO CATEGORY DEBUG: عام
+2026-05-13 22:44:52,072 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:44:53,274 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_252.jpg "HTTP/2 200 OK"
+2026-05-13 22:44:55,636 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:44:55,636 INFO TITLE: الإمارات تشارك في «كونجرس» رفع الأثقال بالهند
+2026-05-13 22:44:55,636 INFO CATEGORY DEBUG: اجتماعية
+2026-05-13 22:44:55,636 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:44:56,920 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_253.jpg "HTTP/2 200 OK"
+2026-05-13 22:44:59,317 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:44:59,317 INFO TITLE: هيئة زايد لأصحاب الهمم..مبادرة «شجع فريقك بروح رياضية» تنتج أوشحة ناديي العين والجزيرة بأيدي منتسبيها
+2026-05-13 22:44:59,317 INFO CATEGORY DEBUG: عام
+2026-05-13 22:44:59,317 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:45:00,710 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_254.jpg "HTTP/2 200 OK"
+2026-05-13 22:45:02,933 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:45:02,933 INFO TITLE: دبي تحتضن احتفالية باريس سان جيرمان بقميصه الجديد
+2026-05-13 22:45:02,933 INFO CATEGORY DEBUG: رياضة
+2026-05-13 22:45:02,933 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:45:04,498 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_255.jpg "HTTP/2 200 OK"
+2026-05-13 22:45:06,799 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:45:06,799 INFO TITLE: 16 لاعباً ولاعبة يمثلون «ألعاب القوى في الخليجية».. والمنافسات تنطلق غدا
+2026-05-13 22:45:06,799 INFO CATEGORY DEBUG: رياضة
+2026-05-13 22:45:06,799 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:45:08,487 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_256.jpg "HTTP/2 200 OK"
+2026-05-13 22:45:09,445 INFO ✅ Added 15 articles.
+2026-05-13 22:46:13,447 INFO 
+🔄 Checking for news... (22:46:13)
+2026-05-13 22:46:49,805 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:46:49,805 INFO TITLE: مجلس الشارقة الرياضي يعتمد تشكيل اللجنة المنظمة لمهرجان «كلباء 2026»
+2026-05-13 22:46:49,805 INFO CATEGORY DEBUG: عام
+2026-05-13 22:46:49,805 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:46:51,587 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_257.jpg "HTTP/2 200 OK"
+2026-05-13 22:46:54,109 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:46:54,109 INFO TITLE: فيلم وثائقي حول معاناة أطباء غزة يحصد جائزة "بافتا" 2026
+2026-05-13 22:46:54,109 INFO CATEGORY DEBUG: فن
+2026-05-13 22:46:54,109 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:46:55,748 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_258.jpg "HTTP/2 200 OK"
+2026-05-13 22:46:58,115 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:46:58,115 INFO TITLE: وفاة الموسيقار المغربي عبد الوهاب الدكالي عن 85 عاما
+2026-05-13 22:46:58,115 INFO CATEGORY DEBUG: فن
+2026-05-13 22:46:58,115 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:46:59,169 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_259.jpg "HTTP/2 200 OK"
+2026-05-13 22:47:01,458 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:47:01,458 INFO TITLE: بريتني سبيرز تعترف بتهمة مخففة لتسوية قضية القيادة تحت تأثير المخدرات والكحول
+2026-05-13 22:47:01,458 INFO CATEGORY DEBUG: فن
+2026-05-13 22:47:01,458 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:47:02,585 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_260.jpg "HTTP/2 200 OK"
+2026-05-13 22:47:04,913 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:47:04,913 INFO TITLE: «الموارد البشرية»: تحديد عطلة عيد الفطر المبارك للقطاعين الحكومي والخاص
+2026-05-13 22:47:04,913 INFO CATEGORY DEBUG: اجتماعية
+2026-05-13 22:47:04,913 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:47:06,205 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_261.jpg "HTTP/2 200 OK"
+2026-05-13 22:47:08,590 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:47:08,590 INFO TITLE: شرطة دبي تنظم محاضرات وفعاليات مجتمعية ورياضية في الخوانيج
+2026-05-13 22:47:08,590 INFO CATEGORY DEBUG: اجتماعية
+2026-05-13 22:47:08,590 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:47:09,356 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_262.jpg "HTTP/2 200 OK"
+2026-05-13 22:47:11,683 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:47:11,684 INFO TITLE: شرطة دبي تنظم الأحد ملتقى الوحيدة المجتمعي
+2026-05-13 22:47:11,684 INFO CATEGORY DEBUG: اجتماعية
+2026-05-13 22:47:11,684 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:47:12,477 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_263.jpg "HTTP/2 200 OK"
+2026-05-13 22:47:13,212 INFO ✅ Added 7 articles.
+2026-05-13 22:49:10,215 INFO 
+🔄 Checking for news... (22:49:10)
+2026-05-13 22:49:48,219 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:49:48,219 INFO TITLE: "دبي الإنسانية" تستعرض إنجازاتها وتناقش أولويات عملها المستقبلي
+2026-05-13 22:49:48,219 INFO CATEGORY DEBUG: اجتماعية
+2026-05-13 22:49:48,219 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:49:49,763 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_264.jpg "HTTP/2 200 OK"
+2026-05-13 22:49:52,135 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:49:52,136 INFO TITLE: الإمارات تشارك البحرين احتفالاتها باليوم الوطني
+2026-05-13 22:49:52,136 INFO CATEGORY DEBUG: عام
+2026-05-13 22:49:52,136 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:49:53,117 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_265.jpg "HTTP/2 200 OK"
+2026-05-13 22:49:55,436 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:49:55,436 INFO TITLE: «الشارقة للتراث» يناقش ممارسات إدارة التراث الثقافي في أوقات الأزمات
+2026-05-13 22:49:55,436 INFO CATEGORY DEBUG: عام
+2026-05-13 22:49:55,436 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:49:56,950 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_266.jpg "HTTP/2 200 OK"
+2026-05-13 22:49:59,287 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:49:59,287 INFO TITLE: قطاع السيارات الألماني مهدد بفقدان 225 ألف وظيفة
+2026-05-13 22:49:59,287 INFO CATEGORY DEBUG: فن
+2026-05-13 22:49:59,287 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:50:01,293 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_267.jpg "HTTP/2 200 OK"
+2026-05-13 22:50:02,109 INFO ✅ Added 4 articles.
+2026-05-13 22:51:18,118 INFO 
+🔄 Checking for news... (22:51:18)
+2026-05-13 22:51:56,381 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:51:56,381 INFO TITLE: برئاسة منصور بن زايد..المجلس الوزاري للذكاء الاصطناعي والتنمية يستعرض جاهزية الوزارات والجهات الاتحادية لتبني أنظمة ونماذج الذكاء الاصطناعي المساعد
+2026-05-13 22:51:56,381 INFO CATEGORY DEBUG: عام
+2026-05-13 22:51:56,381 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:51:57,791 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_268.jpg "HTTP/2 200 OK"
+2026-05-13 22:52:00,087 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:52:00,087 INFO TITLE: "العليا للأخوة الإنسانية": 2026 يشهد توسع مبادراتها لترسيخ قيم التعايش
+2026-05-13 22:52:00,087 INFO CATEGORY DEBUG: اجتماعية
+2026-05-13 22:52:00,087 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:52:01,441 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_269.jpg "HTTP/2 200 OK"
+2026-05-13 22:52:02,219 INFO ✅ Added 2 articles.
+2026-05-13 22:53:07,227 INFO 
+🔄 Checking for news... (22:53:07)
+2026-05-13 22:53:46,016 INFO 
+🟢 NEW ARTICLE
+2026-05-13 22:53:46,016 INFO TITLE: «دبي الإسلامي» يسلم «بيت الخير» دعما ماليا لكسوة العيد
+2026-05-13 22:53:46,016 INFO CATEGORY DEBUG: اجتماعية
+2026-05-13 22:53:46,016 INFO AVAILABLE KEYS: dict_keys(['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام'])
+2026-05-13 22:53:47,384 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_270.jpg "HTTP/2 200 OK"
+2026-05-13 22:53:48,117 INFO ✅ Added 1 articles.
+2026-05-13 22:53:49,522 INFO 🛑 Stopped manually
+2026-05-13 22:58:39,379 INFO 🚀 APP STARTED
+2026-05-13 22:58:39,379 INFO 📰 WAITING FOR NEWS...
+2026-05-13 22:58:39,381 INFO 🚀 Workers started
+2026-05-13 22:58:39,381 INFO 
+🔄 Checking for news... (22:58:39)
+2026-05-13 22:58:43,455 INFO 😴 No new updates.
+2026-05-13 22:58:46,179 INFO PRIORITY POST SENT: ذياب بن محمد بن زايد يُكرِّم فِرق عمل ألعاب الماسترز أبوظبي 2026 ويوجّه بإقامة «ألعاب الماسترز الإماراتية» سنوياً
+2026-05-13 22:59:01,296 INFO 🛑 Stopped manually
+2026-05-13 23:05:04,928 INFO 🚀 APP STARTED
+2026-05-13 23:05:04,928 INFO 📰 WAITING FOR NEWS...
+2026-05-13 23:05:04,932 INFO 🚀 Workers started
+2026-05-13 23:05:04,932 INFO 
+🔄 Checking for news... (23:05:04)
+2026-05-13 23:05:09,263 INFO 😴 No new updates.
+2026-05-13 23:05:11,901 INFO PRIORITY POST SENT: رئيس الدولة وأمير قطر يبحثان خلال اتصال هاتفي العلاقات الأخوية والتطورات الإقليمية
+2026-05-14 00:18:24,933 INFO 🚀 APP STARTED
+2026-05-14 00:18:24,933 INFO 📰 WAITING FOR NEWS...
+2026-05-14 00:18:24,933 INFO 🚀 Workers started
+2026-05-14 00:18:24,933 INFO 
+🔄 Checking for news... (00:18:24)
+2026-05-14 00:18:29,143 INFO 
+🟢 NEW ARTICLE: 25 ميدالية للاعبي "نادي الإمارات" لألعاب القوى ببطولة الإمارات
+2026-05-14 00:18:29,143 INFO CATEGORY DEBUG: رياضة
+2026-05-14 00:18:29,143 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:18:30,133 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_271.jpg "HTTP/2 200 OK"
+2026-05-14 00:18:31,030 INFO PRIORITY POST SENT: 25 ميدالية للاعبي "نادي الإمارات" لألعاب القوى ببطولة الإمارات
+2026-05-14 00:18:32,471 INFO 
+🟢 NEW ARTICLE: نهيان بن زايد يكرِّم عدداً من المواطنين والمقيمين في الدولة على أدائهم المتميز في ماراثونَي بوسطن ولندن
+2026-05-14 00:18:32,471 INFO CATEGORY DEBUG: عام
+2026-05-14 00:18:32,471 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:18:33,174 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_272.jpg "HTTP/2 200 OK"
+2026-05-14 00:18:33,928 INFO ✅ Added 2 articles.
+2026-05-14 00:19:37,931 INFO 
+🔄 Checking for news... (00:19:37)
+2026-05-14 00:20:07,791 INFO 
+🟢 NEW ARTICLE: الاتحاد الأوروبي يجدد دعوته لإعادة فتح مضيق هرمز ووقف التصعيد
+2026-05-14 00:20:07,791 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:20:07,791 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:20:08,631 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_273.jpg "HTTP/2 200 OK"
+2026-05-14 00:20:10,866 INFO 
+🟢 NEW ARTICLE: مفتى بولندا: الاعتداءات الإيرانية على الإمارات جريمة في حق قيم الإسلام وتعاليمه
+2026-05-14 00:20:10,866 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:20:10,867 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:20:11,734 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_274.jpg "HTTP/2 200 OK"
+2026-05-14 00:20:13,964 INFO 
+🟢 NEW ARTICLE: رابطة العالم الإسلامي تدين استهداف الإمارات وقطر والكويت
+2026-05-14 00:20:13,964 INFO CATEGORY DEBUG: عام
+2026-05-14 00:20:13,965 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:20:14,436 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_275.jpg "HTTP/2 200 OK"
+2026-05-14 00:20:16,692 INFO 
+🟢 NEW ARTICLE: أمين الجامعة العربية يدين استهداف الكويت والإمارات والمياه الإقليمية لقطر ويؤكد تضامنه مع البحرين
+2026-05-14 00:20:16,692 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:20:16,692 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:20:17,282 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_276.jpg "HTTP/2 200 OK"
+2026-05-14 00:20:19,616 INFO 
+🟢 NEW ARTICLE: هزاع بن زايد يزور محمد زيتون المهيري في منزله بمنطقة العين
+2026-05-14 00:20:19,616 INFO CATEGORY DEBUG: اجتماعية
+2026-05-14 00:20:19,616 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:20:20,449 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_277.jpg "HTTP/2 200 OK"
+2026-05-14 00:20:23,143 INFO 
+🟢 NEW ARTICLE: "دبي الإنسانية" تستعرض إنجازاتها وتناقش أولويات عملها المستقبلي
+2026-05-14 00:20:23,143 INFO CATEGORY DEBUG: اجتماعية
+2026-05-14 00:20:23,143 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:20:24,489 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_278.jpg "HTTP/2 200 OK"
+2026-05-14 00:20:26,767 INFO 
+🟢 NEW ARTICLE: سعود بن صقر يشهد حفل عقد قران سالم بن سلطان بن حميد القاسمي
+2026-05-14 00:20:26,767 INFO CATEGORY DEBUG: فن
+2026-05-14 00:20:26,767 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:20:27,927 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_279.jpg "HTTP/2 200 OK"
+2026-05-14 00:20:30,267 INFO 
+🟢 NEW ARTICLE: السعودية تدين بأشد العبارات الاعتداءات الإيرانية على المنشآت المدنية والاقتصادية في الإمارات
+2026-05-14 00:20:30,267 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:20:30,273 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:20:30,919 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_280.jpg "HTTP/2 200 OK"
+2026-05-14 00:20:33,305 INFO 
+🟢 NEW ARTICLE: وزارة الخارجية السعودية تعرب عن إدانة المملكة واستنكارها بأشد العبارات للاستهداف الإيراني لمنشآت مدنية واقتصادية في دولة الإمارات
+2026-05-14 00:20:33,305 INFO CATEGORY DEBUG: عام
+2026-05-14 00:20:33,305 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:20:34,154 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_281.jpg "HTTP/2 200 OK"
+2026-05-14 00:20:36,635 INFO 
+🟢 NEW ARTICLE: السعودية تدين وتستنكر المخطط الإرهابي الذي استهدف المساس بالوحدة الوطنية والاستقرار في الإمارات
+2026-05-14 00:20:36,635 INFO CATEGORY DEBUG: عام
+2026-05-14 00:20:36,635 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:20:37,210 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_282.jpg "HTTP/2 200 OK"
+2026-05-14 00:20:39,556 INFO 
+🟢 NEW ARTICLE: السيسي وماكرون يشددان على تثبيت وقف حرب غزة واحتواء التصعيد الإقليمي
+2026-05-14 00:20:39,556 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:20:39,560 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:20:40,424 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_283.jpg "HTTP/2 200 OK"
+2026-05-14 00:20:42,786 INFO 
+🟢 NEW ARTICLE: مصر تدين الاعتداءات الإيرانية على الإمارات وتؤكد تضامنها الكامل معها
+2026-05-14 00:20:42,786 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:20:42,786 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:20:43,473 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_284.jpg "HTTP/2 200 OK"
+2026-05-14 00:20:45,875 INFO 
+🟢 NEW ARTICLE: أدان خلاله الاعتداءات الإيرانية الإرهابية ضد الإمارات.. رئيس الدولة يتلقى اتصالاً هاتفياً من الرئيس المصري
+2026-05-14 00:20:45,875 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:20:45,875 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:20:46,554 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_285.jpg "HTTP/2 200 OK"
+2026-05-14 00:20:48,921 INFO 
+🟢 NEW ARTICLE: البحرين تُدين استمرار الاعتداءات الإيرانية السافرة على دولة الإمارات
+2026-05-14 00:20:48,921 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:20:48,921 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:20:49,642 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_286.jpg "HTTP/2 200 OK"
+2026-05-14 00:20:52,106 INFO 
+🟢 NEW ARTICLE: تأسيس مشروع لإنتاج السيارات الكهربائية وخلايا البطاريات بسلطنة عمان
+2026-05-14 00:20:52,106 INFO CATEGORY DEBUG: اجتماعية
+2026-05-14 00:20:52,106 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:20:52,973 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_287.jpg "HTTP/2 200 OK"
+2026-05-14 00:20:55,289 INFO 
+🟢 NEW ARTICLE: أمين عام مجلس التعاون يدين بأشد العبارات الهجمات الإيرانية الآثمة على الإمارات والكويت
+2026-05-14 00:20:55,289 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:20:55,289 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:20:55,936 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_288.jpg "HTTP/2 200 OK"
+2026-05-14 00:20:58,150 INFO 
+🟢 NEW ARTICLE: رئيس البرلمان العربي يدين تسلل عناصر من الحرس الثوري الإيراني إلى جزيرة بوبيان الكويتية
+2026-05-14 00:20:58,150 INFO CATEGORY DEBUG: عام
+2026-05-14 00:20:58,150 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:20:58,747 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_289.jpg "HTTP/2 200 OK"
+2026-05-14 00:21:01,103 INFO 
+🟢 NEW ARTICLE: الرئيس السوري يستقبل ثاني الزيودي ويبحثان فرص الشراكة لدعم جهود التعافي الاقتصادي في سوريا
+2026-05-14 00:21:01,103 INFO CATEGORY DEBUG: عام
+2026-05-14 00:21:01,103 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:21:02,389 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_290.jpg "HTTP/2 200 OK"
+2026-05-14 00:21:04,631 INFO 
+🟢 NEW ARTICLE: رئيس البرلمان العربي يدين اختطاف ناقلة نفط على متنها عدد من البحارة المصريين
+2026-05-14 00:21:04,631 INFO CATEGORY DEBUG: عام
+2026-05-14 00:21:04,631 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:21:05,718 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_291.jpg "HTTP/2 200 OK"
+2026-05-14 00:21:08,087 INFO 
+🟢 NEW ARTICLE: النمسا.. تسارع وتيرة التحول الرقمي في القطاع القانوني
+2026-05-14 00:21:08,087 INFO CATEGORY DEBUG: اجتماعية
+2026-05-14 00:21:08,087 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:21:09,100 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_292.jpg "HTTP/2 200 OK"
+2026-05-14 00:21:11,420 INFO 
+🟢 NEW ARTICLE: النرويج تنضم لبرنامج دعم الصناعات الدفاعية الأوروبية
+2026-05-14 00:21:11,420 INFO CATEGORY DEBUG: عام
+2026-05-14 00:21:11,420 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:21:13,002 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_293.jpg "HTTP/2 200 OK"
+2026-05-14 00:21:15,447 INFO 
+🟢 NEW ARTICLE: تحطم طائرة تدريب أميركية ونجاة الطيارين
+2026-05-14 00:21:15,447 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:21:15,452 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:21:17,352 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_294.jpg "HTTP/2 200 OK"
+2026-05-14 00:21:19,683 INFO 
+🟢 NEW ARTICLE: «أديس 2026».. مدينة مصدر تستعرض مشروع «M19»
+2026-05-14 00:21:19,683 INFO CATEGORY DEBUG: اجتماعية
+2026-05-14 00:21:19,683 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:21:20,770 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_295.jpg "HTTP/2 200 OK"
+2026-05-14 00:21:23,112 INFO 
+🟢 NEW ARTICLE: «العين» لإدارة الأصول تبدأ أعمال البناء في «فورسيزونز برايفت ريزيدنسز أبوظبي»
+2026-05-14 00:21:23,112 INFO CATEGORY DEBUG: عام
+2026-05-14 00:21:23,112 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:21:24,360 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_296.jpg "HTTP/2 200 OK"
+2026-05-14 00:21:25,147 INFO ✅ Added 24 articles.
+2026-05-14 00:22:34,148 INFO 
+🔄 Checking for news... (00:22:34)
+2026-05-14 00:23:07,717 INFO 
+🟢 NEW ARTICLE: «بارتنرز كابيتال» تختار أبوظبي مقراً جديداً لتوسّعها العالمي
+2026-05-14 00:23:07,717 INFO CATEGORY DEBUG: عام
+2026-05-14 00:23:07,717 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:23:08,914 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_297.jpg "HTTP/2 200 OK"
+2026-05-14 00:23:11,181 INFO 
+🟢 NEW ARTICLE: 38 % نمواً في عدد القضايا لدى «أبوظبي الدولي للتحكيم»
+2026-05-14 00:23:11,181 INFO CATEGORY DEBUG: عام
+2026-05-14 00:23:11,181 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:23:12,014 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_298.jpg "HTTP/2 200 OK"
+2026-05-14 00:23:14,282 INFO 
+🟢 NEW ARTICLE: اتحاد مصارف الإمارات يسعى للحصول على تمثيل للدولة في مجلس إدارة «سويفت»
+2026-05-14 00:23:14,282 INFO CATEGORY DEBUG: عام
+2026-05-14 00:23:14,284 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:23:15,632 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_299.jpg "HTTP/2 200 OK"
+2026-05-14 00:23:17,986 INFO 
+🟢 NEW ARTICLE: «مركز التخطيط العمراني» يستعرض حلولاً ذكية للمشهد الحضري بأبوظبي خلال «أديس 2026»
+2026-05-14 00:23:17,986 INFO CATEGORY DEBUG: عام
+2026-05-14 00:23:17,986 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:23:19,014 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_300.jpg "HTTP/2 200 OK"
+2026-05-14 00:23:21,366 INFO 
+🟢 NEW ARTICLE: الإمارات للدراجات على منصة التتويج في المرحلة الأولى لطواف المجر
+2026-05-14 00:23:21,367 INFO CATEGORY DEBUG: رياضة
+2026-05-14 00:23:21,367 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:23:22,484 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_301.jpg "HTTP/2 200 OK"
+2026-05-14 00:23:24,777 INFO 
+🟢 NEW ARTICLE: ذياب بن محمد بن زايد يُكرِّم فِرق عمل ألعاب الماسترز أبوظبي 2026 ويوجّه بإقامة «ألعاب الماسترز الإماراتية» سنوياً
+2026-05-14 00:23:24,778 INFO CATEGORY DEBUG: عام
+2026-05-14 00:23:24,778 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:23:26,061 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_302.jpg "HTTP/2 200 OK"
+2026-05-14 00:23:28,596 INFO 
+🟢 NEW ARTICLE: الإمارات تشارك في «كونجرس» رفع الأثقال بالهند
+2026-05-14 00:23:28,596 INFO CATEGORY DEBUG: اجتماعية
+2026-05-14 00:23:28,596 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:23:29,728 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_303.jpg "HTTP/2 200 OK"
+2026-05-14 00:23:32,116 INFO 
+🟢 NEW ARTICLE: هيئة زايد لأصحاب الهمم..مبادرة «شجع فريقك بروح رياضية» تنتج أوشحة ناديي العين والجزيرة بأيدي منتسبيها
+2026-05-14 00:23:32,116 INFO CATEGORY DEBUG: عام
+2026-05-14 00:23:32,116 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:23:33,179 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_304.jpg "HTTP/2 200 OK"
+2026-05-14 00:23:36,024 INFO 
+🟢 NEW ARTICLE: دبي تحتضن احتفالية باريس سان جيرمان بقميصه الجديد
+2026-05-14 00:23:36,024 INFO CATEGORY DEBUG: رياضة
+2026-05-14 00:23:36,024 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:23:37,351 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_305.jpg "HTTP/2 200 OK"
+2026-05-14 00:23:39,760 INFO 
+🟢 NEW ARTICLE: 16 لاعباً ولاعبة يمثلون «ألعاب القوى في الخليجية».. والمنافسات تنطلق غدا
+2026-05-14 00:23:39,760 INFO CATEGORY DEBUG: رياضة
+2026-05-14 00:23:39,760 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:23:41,118 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_306.jpg "HTTP/2 200 OK"
+2026-05-14 00:23:43,454 INFO 
+🟢 NEW ARTICLE: فيلم وثائقي حول معاناة أطباء غزة يحصد جائزة "بافتا" 2026
+2026-05-14 00:23:43,454 INFO CATEGORY DEBUG: فن
+2026-05-14 00:23:43,454 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:23:44,944 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_307.jpg "HTTP/2 200 OK"
+2026-05-14 00:23:47,388 INFO 
+🟢 NEW ARTICLE: وفاة الموسيقار المغربي عبد الوهاب الدكالي عن 85 عاما
+2026-05-14 00:23:47,388 INFO CATEGORY DEBUG: فن
+2026-05-14 00:23:47,388 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:23:48,386 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_308.jpg "HTTP/2 200 OK"
+2026-05-14 00:23:49,125 INFO ✅ Added 12 articles.
+2026-05-14 00:25:26,241 INFO 🛑 Stopped manually
+2026-05-14 00:28:55,878 INFO 🚀 APP STARTED
+2026-05-14 00:28:55,878 INFO 📰 WAITING FOR NEWS...
+2026-05-14 00:28:55,878 INFO 🚀 Workers started
+2026-05-14 00:28:55,878 INFO 
+🔄 Checking for news... (00:28:55)
+2026-05-14 00:29:00,877 INFO 
+🟢 NEW ARTICLE: 25 ميدالية للاعبي "نادي الإمارات" لألعاب القوى ببطولة الإمارات
+2026-05-14 00:29:00,877 INFO CATEGORY DEBUG: رياضة
+2026-05-14 00:29:00,877 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:29:02,027 INFO PRIORITY POST SENT: 25 ميدالية للاعبي "نادي الإمارات" لألعاب القوى ببطولة الإمارات
+2026-05-14 00:29:02,059 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_309.jpg "HTTP/2 200 OK"
+2026-05-14 00:29:04,517 INFO 
+🟢 NEW ARTICLE: نهيان بن زايد يكرِّم عدداً من المواطنين والمقيمين في الدولة على أدائهم المتميز في ماراثونَي بوسطن ولندن
+2026-05-14 00:29:04,517 INFO CATEGORY DEBUG: عام
+2026-05-14 00:29:04,517 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:29:05,269 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_310.jpg "HTTP/2 200 OK"
+2026-05-14 00:29:06,078 INFO ✅ Added 2 articles.
+2026-05-14 00:30:08,084 INFO 
+🔄 Checking for news... (00:30:08)
+2026-05-14 00:35:02,316 INFO 🚀 APP STARTED
+2026-05-14 00:35:02,316 INFO 📰 WAITING FOR NEWS...
+2026-05-14 00:35:02,316 INFO 🚀 Workers started
+2026-05-14 00:35:02,316 INFO 
+🔄 Checking for news... (00:35:02)
+2026-05-14 00:35:07,085 INFO 
+🟢 NEW ARTICLE: الاتحاد الأوروبي يجدد دعوته لإعادة فتح مضيق هرمز ووقف التصعيد
+2026-05-14 00:35:07,085 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:35:07,085 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:35:08,567 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_311.jpg "HTTP/2 200 OK"
+2026-05-14 00:35:09,046 INFO PRIORITY POST SENT: نهيان بن زايد يكرِّم عدداً من المواطنين والمقيمين في الدولة على أدائهم المتميز في ماراثونَي بوسطن ولندن
+2026-05-14 00:35:10,110 INFO ✅ Added 1 articles.
+2026-05-14 00:36:31,115 INFO 
+🔄 Checking for news... (00:36:31)
+2026-05-14 00:36:58,545 INFO 
+🟢 NEW ARTICLE: مفتى بولندا: الاعتداءات الإيرانية على الإمارات جريمة في حق قيم الإسلام وتعاليمه
+2026-05-14 00:36:58,545 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:36:58,546 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:37:00,301 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_312.jpg "HTTP/2 200 OK"
+2026-05-14 00:37:02,648 INFO 
+🟢 NEW ARTICLE: رابطة العالم الإسلامي تدين استهداف الإمارات وقطر والكويت
+2026-05-14 00:37:02,648 INFO CATEGORY DEBUG: عام
+2026-05-14 00:37:02,648 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:37:03,572 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_313.jpg "HTTP/2 200 OK"
+2026-05-14 00:37:05,974 INFO 
+🟢 NEW ARTICLE: أمين الجامعة العربية يدين استهداف الكويت والإمارات والمياه الإقليمية لقطر ويؤكد تضامنه مع البحرين
+2026-05-14 00:37:05,974 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:37:05,974 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:37:07,224 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_314.jpg "HTTP/2 200 OK"
+2026-05-14 00:37:09,578 INFO 
+🟢 NEW ARTICLE: الإمارات تنفي ما يتم تداوله بشأن زيارة رئيس الوزراء الإسرائيلي أو استقبال وفد عسكري إسرائيلي
+2026-05-14 00:37:09,579 INFO CATEGORY DEBUG: عام
+2026-05-14 00:37:09,579 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:37:10,120 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_315.jpg "HTTP/2 200 OK"
+2026-05-14 00:37:12,515 INFO 
+🟢 NEW ARTICLE: هزاع بن زايد يزور محمد زيتون المهيري في منزله بمنطقة العين
+2026-05-14 00:37:12,515 INFO CATEGORY DEBUG: اجتماعية
+2026-05-14 00:37:12,515 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:37:14,189 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_316.jpg "HTTP/2 200 OK"
+2026-05-14 00:37:16,459 INFO 
+🟢 NEW ARTICLE: "دبي الإنسانية" تستعرض إنجازاتها وتناقش أولويات عملها المستقبلي
+2026-05-14 00:37:16,459 INFO CATEGORY DEBUG: اجتماعية
+2026-05-14 00:37:16,459 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:37:17,119 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_317.jpg "HTTP/2 200 OK"
+2026-05-14 00:37:19,306 INFO 
+🟢 NEW ARTICLE: السعودية تدين بأشد العبارات الاعتداءات الإيرانية على المنشآت المدنية والاقتصادية في الإمارات
+2026-05-14 00:37:19,306 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:37:19,306 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:37:20,403 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_318.jpg "HTTP/2 200 OK"
+2026-05-14 00:37:23,035 INFO 
+🟢 NEW ARTICLE: وزارة الخارجية السعودية تعرب عن إدانة المملكة واستنكارها بأشد العبارات للاستهداف الإيراني لمنشآت مدنية واقتصادية في دولة الإمارات
+2026-05-14 00:37:23,035 INFO CATEGORY DEBUG: عام
+2026-05-14 00:37:23,035 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:37:24,104 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_319.jpg "HTTP/2 200 OK"
+2026-05-14 00:37:26,340 INFO 
+🟢 NEW ARTICLE: السعودية تدين وتستنكر المخطط الإرهابي الذي استهدف المساس بالوحدة الوطنية والاستقرار في الإمارات
+2026-05-14 00:37:26,340 INFO CATEGORY DEBUG: عام
+2026-05-14 00:37:26,340 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:37:27,250 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_320.jpg "HTTP/2 200 OK"
+2026-05-14 00:37:29,624 INFO 
+🟢 NEW ARTICLE: السيسي وماكرون يشددان على تثبيت وقف حرب غزة واحتواء التصعيد الإقليمي
+2026-05-14 00:37:29,624 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:37:29,624 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:37:31,194 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_321.jpg "HTTP/2 200 OK"
+2026-05-14 00:37:33,409 INFO 
+🟢 NEW ARTICLE: مصر تدين الاعتداءات الإيرانية على الإمارات وتؤكد تضامنها الكامل معها
+2026-05-14 00:37:33,409 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:37:33,409 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:37:34,383 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_322.jpg "HTTP/2 200 OK"
+2026-05-14 00:37:36,713 INFO 
+🟢 NEW ARTICLE: أدان خلاله الاعتداءات الإيرانية الإرهابية ضد الإمارات.. رئيس الدولة يتلقى اتصالاً هاتفياً من الرئيس المصري
+2026-05-14 00:37:36,713 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:37:36,713 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:37:37,755 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_323.jpg "HTTP/2 200 OK"
+2026-05-14 00:37:40,172 INFO 
+🟢 NEW ARTICLE: البحرين تُدين استمرار الاعتداءات الإيرانية السافرة على دولة الإمارات
+2026-05-14 00:37:40,172 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:37:40,172 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:37:40,928 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_324.jpg "HTTP/2 200 OK"
+2026-05-14 00:37:43,337 INFO 
+🟢 NEW ARTICLE: تأسيس مشروع لإنتاج السيارات الكهربائية وخلايا البطاريات بسلطنة عمان
+2026-05-14 00:37:43,337 INFO CATEGORY DEBUG: اجتماعية
+2026-05-14 00:37:43,337 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:37:44,511 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_325.jpg "HTTP/2 200 OK"
+2026-05-14 00:37:46,775 INFO 
+🟢 NEW ARTICLE: أمين عام مجلس التعاون يدين بأشد العبارات الهجمات الإيرانية الآثمة على الإمارات والكويت
+2026-05-14 00:37:46,775 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:37:46,775 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:37:48,094 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_326.jpg "HTTP/2 200 OK"
+2026-05-14 00:37:50,354 INFO 
+🟢 NEW ARTICLE: رئيس البرلمان العربي يدين تسلل عناصر من الحرس الثوري الإيراني إلى جزيرة بوبيان الكويتية
+2026-05-14 00:37:50,355 INFO CATEGORY DEBUG: عام
+2026-05-14 00:37:50,355 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:37:51,782 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_327.jpg "HTTP/2 200 OK"
+2026-05-14 00:37:54,563 INFO 
+🟢 NEW ARTICLE: الرئيس السوري يستقبل ثاني الزيودي ويبحثان فرص الشراكة لدعم جهود التعافي الاقتصادي في سوريا
+2026-05-14 00:37:54,563 INFO CATEGORY DEBUG: عام
+2026-05-14 00:37:54,563 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:37:55,650 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_328.jpg "HTTP/2 200 OK"
+2026-05-14 00:37:57,906 INFO 
+🟢 NEW ARTICLE: رئيس البرلمان العربي يدين اختطاف ناقلة نفط على متنها عدد من البحارة المصريين
+2026-05-14 00:37:57,906 INFO CATEGORY DEBUG: عام
+2026-05-14 00:37:57,906 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:37:59,120 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_329.jpg "HTTP/2 200 OK"
+2026-05-14 00:38:01,465 INFO 
+🟢 NEW ARTICLE: النمسا.. تسارع وتيرة التحول الرقمي في القطاع القانوني
+2026-05-14 00:38:01,465 INFO CATEGORY DEBUG: اجتماعية
+2026-05-14 00:38:01,465 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:38:02,379 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_330.jpg "HTTP/2 200 OK"
+2026-05-14 00:38:04,666 INFO 
+🟢 NEW ARTICLE: النرويج تنضم لبرنامج دعم الصناعات الدفاعية الأوروبية
+2026-05-14 00:38:04,666 INFO CATEGORY DEBUG: عام
+2026-05-14 00:38:04,666 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:38:06,165 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_331.jpg "HTTP/2 200 OK"
+2026-05-14 00:38:08,745 INFO 
+🟢 NEW ARTICLE: تحطم طائرة تدريب أميركية ونجاة الطيارين
+2026-05-14 00:38:08,745 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:38:08,745 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:38:09,973 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_332.jpg "HTTP/2 200 OK"
+2026-05-14 00:38:12,299 INFO 
+🟢 NEW ARTICLE: «أديس 2026».. مدينة مصدر تستعرض مشروع «M19»
+2026-05-14 00:38:12,301 INFO CATEGORY DEBUG: اجتماعية
+2026-05-14 00:38:12,301 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:38:13,623 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_333.jpg "HTTP/2 200 OK"
+2026-05-14 00:38:15,996 INFO 
+🟢 NEW ARTICLE: «العين» لإدارة الأصول تبدأ أعمال البناء في «فورسيزونز برايفت ريزيدنسز أبوظبي»
+2026-05-14 00:38:15,996 INFO CATEGORY DEBUG: عام
+2026-05-14 00:38:15,996 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:38:17,210 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_334.jpg "HTTP/2 200 OK"
+2026-05-14 00:38:18,685 INFO ✅ Added 23 articles.
+2026-05-14 00:39:08,092 INFO 🛑 Stopped manually
+2026-05-14 00:43:38,138 INFO 🚀 APP STARTED
+2026-05-14 00:43:38,138 INFO 📰 WAITING FOR NEWS...
+2026-05-14 00:43:38,139 INFO 🚀 Workers started
+2026-05-14 00:43:38,139 INFO 
+🔄 Checking for news... (00:43:38)
+2026-05-14 00:43:42,444 INFO 
+🟢 NEW ARTICLE: 25 ميدالية للاعبي "نادي الإمارات" لألعاب القوى ببطولة الإمارات
+2026-05-14 00:43:42,444 INFO CATEGORY DEBUG: رياضة
+2026-05-14 00:43:42,444 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:43:44,048 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_335.jpg "HTTP/2 200 OK"
+2026-05-14 00:43:46,942 INFO 
+🟢 NEW ARTICLE: نهيان بن زايد يكرِّم عدداً من المواطنين والمقيمين في الدولة على أدائهم المتميز في ماراثونَي بوسطن ولندن
+2026-05-14 00:43:46,942 INFO CATEGORY DEBUG: عام
+2026-05-14 00:43:46,942 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:43:48,277 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_336.jpg "HTTP/2 200 OK"
+2026-05-14 00:43:50,196 INFO 🛑 Stopped manually
+2026-05-14 00:44:39,654 INFO 🚀 APP STARTED
+2026-05-14 00:44:39,654 INFO 📰 WAITING FOR NEWS...
+2026-05-14 00:44:39,654 INFO 🚀 Workers started
+2026-05-14 00:44:39,654 INFO 
+🔄 Checking for news... (00:44:39)
+2026-05-14 00:44:44,297 INFO 
+🟢 NEW ARTICLE: 25 ميدالية للاعبي "نادي الإمارات" لألعاب القوى ببطولة الإمارات
+2026-05-14 00:44:44,297 INFO CATEGORY DEBUG: رياضة
+2026-05-14 00:44:44,297 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:44:45,959 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_337.jpg "HTTP/2 200 OK"
+2026-05-14 00:44:48,274 INFO 
+🟢 NEW ARTICLE: نهيان بن زايد يكرِّم عدداً من المواطنين والمقيمين في الدولة على أدائهم المتميز في ماراثونَي بوسطن ولندن
+2026-05-14 00:44:48,274 INFO CATEGORY DEBUG: عام
+2026-05-14 00:44:48,274 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:44:49,739 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_338.jpg "HTTP/2 200 OK"
+2026-05-14 00:44:51,570 INFO ✅ Added 2 articles.
+2026-05-14 00:44:52,351 INFO PRIORITY POST SENT: نهيان بن زايد يكرِّم عدداً من المواطنين والمقيمين في الدولة على أدائهم المتميز في ماراثونَي بوسطن ولندن
+2026-05-14 00:45:55,098 INFO PRIORITY POST SENT: 25 ميدالية للاعبي "نادي الإمارات" لألعاب القوى ببطولة الإمارات
+2026-05-14 00:46:35,574 INFO 
+🔄 Checking for news... (00:46:35)
+2026-05-14 00:47:02,213 INFO 
+🟢 NEW ARTICLE: الاتحاد الأوروبي يجدد دعوته لإعادة فتح مضيق هرمز ووقف التصعيد
+2026-05-14 00:47:02,213 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:47:02,213 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:47:03,508 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_339.jpg "HTTP/2 200 OK"
+2026-05-14 00:47:05,839 INFO 
+🟢 NEW ARTICLE: مفتى بولندا: الاعتداءات الإيرانية على الإمارات جريمة في حق قيم الإسلام وتعاليمه
+2026-05-14 00:47:05,839 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:47:05,839 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:47:07,346 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_340.jpg "HTTP/2 200 OK"
+2026-05-14 00:47:09,471 INFO PRIORITY POST SENT: مفتى بولندا: الاعتداءات الإيرانية على الإمارات جريمة في حق قيم الإسلام وتعاليمه
+2026-05-14 00:47:09,791 INFO 
+🟢 NEW ARTICLE: رابطة العالم الإسلامي تدين استهداف الإمارات وقطر والكويت
+2026-05-14 00:47:09,791 INFO CATEGORY DEBUG: عام
+2026-05-14 00:47:09,792 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:47:10,746 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_341.jpg "HTTP/2 200 OK"
+2026-05-14 00:47:13,038 INFO 
+🟢 NEW ARTICLE: أمين الجامعة العربية يدين استهداف الكويت والإمارات والمياه الإقليمية لقطر ويؤكد تضامنه مع البحرين
+2026-05-14 00:47:13,038 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:47:13,038 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:47:14,169 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_342.jpg "HTTP/2 200 OK"
+2026-05-14 00:47:16,466 INFO 
+🟢 NEW ARTICLE: الإمارات تنفي ما يتم تداوله بشأن زيارة رئيس الوزراء الإسرائيلي أو استقبال وفد عسكري إسرائيلي
+2026-05-14 00:47:16,466 INFO CATEGORY DEBUG: عام
+2026-05-14 00:47:16,466 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:47:17,550 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_343.jpg "HTTP/2 200 OK"
+2026-05-14 00:47:19,991 INFO 
+🟢 NEW ARTICLE: هزاع بن زايد يزور محمد زيتون المهيري في منزله بمنطقة العين
+2026-05-14 00:47:19,991 INFO CATEGORY DEBUG: اجتماعية
+2026-05-14 00:47:19,991 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:47:21,609 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_344.jpg "HTTP/2 200 OK"
+2026-05-14 00:47:23,894 INFO 
+🟢 NEW ARTICLE: "دبي الإنسانية" تستعرض إنجازاتها وتناقش أولويات عملها المستقبلي
+2026-05-14 00:47:23,894 INFO CATEGORY DEBUG: اجتماعية
+2026-05-14 00:47:23,894 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:47:25,418 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_345.jpg "HTTP/2 200 OK"
+2026-05-14 00:47:27,743 INFO 
+🟢 NEW ARTICLE: السعودية تدين بأشد العبارات الاعتداءات الإيرانية على المنشآت المدنية والاقتصادية في الإمارات
+2026-05-14 00:47:27,743 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:47:27,743 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:47:28,853 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_346.jpg "HTTP/2 200 OK"
+2026-05-14 00:47:31,197 INFO 
+🟢 NEW ARTICLE: وزارة الخارجية السعودية تعرب عن إدانة المملكة واستنكارها بأشد العبارات للاستهداف الإيراني لمنشآت مدنية واقتصادية في دولة الإمارات
+2026-05-14 00:47:31,197 INFO CATEGORY DEBUG: عام
+2026-05-14 00:47:31,197 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:47:32,275 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_347.jpg "HTTP/2 200 OK"
+2026-05-14 00:47:34,534 INFO 
+🟢 NEW ARTICLE: السعودية تدين وتستنكر المخطط الإرهابي الذي استهدف المساس بالوحدة الوطنية والاستقرار في الإمارات
+2026-05-14 00:47:34,534 INFO CATEGORY DEBUG: عام
+2026-05-14 00:47:34,534 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:47:35,552 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_348.jpg "HTTP/2 200 OK"
+2026-05-14 00:47:37,829 INFO 
+🟢 NEW ARTICLE: السيسي وماكرون يشددان على تثبيت وقف حرب غزة واحتواء التصعيد الإقليمي
+2026-05-14 00:47:37,829 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:47:37,829 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:47:39,533 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_349.jpg "HTTP/2 200 OK"
+2026-05-14 00:47:41,961 INFO 
+🟢 NEW ARTICLE: مصر تدين الاعتداءات الإيرانية على الإمارات وتؤكد تضامنها الكامل معها
+2026-05-14 00:47:41,961 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:47:41,961 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:47:43,081 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_350.jpg "HTTP/2 200 OK"
+2026-05-14 00:47:45,360 INFO 
+🟢 NEW ARTICLE: أدان خلاله الاعتداءات الإيرانية الإرهابية ضد الإمارات.. رئيس الدولة يتلقى اتصالاً هاتفياً من الرئيس المصري
+2026-05-14 00:47:45,360 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:47:45,360 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:47:46,133 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_351.jpg "HTTP/2 200 OK"
+2026-05-14 00:47:48,411 INFO 
+🟢 NEW ARTICLE: البحرين تُدين استمرار الاعتداءات الإيرانية السافرة على دولة الإمارات
+2026-05-14 00:47:48,411 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:47:48,411 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:47:49,586 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_352.jpg "HTTP/2 200 OK"
+2026-05-14 00:47:51,865 INFO 
+🟢 NEW ARTICLE: تأسيس مشروع لإنتاج السيارات الكهربائية وخلايا البطاريات بسلطنة عمان
+2026-05-14 00:47:51,865 INFO CATEGORY DEBUG: اجتماعية
+2026-05-14 00:47:51,865 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:47:53,018 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_353.jpg "HTTP/2 200 OK"
+2026-05-14 00:47:55,247 INFO 
+🟢 NEW ARTICLE: أمين عام مجلس التعاون يدين بأشد العبارات الهجمات الإيرانية الآثمة على الإمارات والكويت
+2026-05-14 00:47:55,247 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:47:55,247 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:47:56,734 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_354.jpg "HTTP/2 200 OK"
+2026-05-14 00:47:59,011 INFO 
+🟢 NEW ARTICLE: رئيس البرلمان العربي يدين تسلل عناصر من الحرس الثوري الإيراني إلى جزيرة بوبيان الكويتية
+2026-05-14 00:47:59,011 INFO CATEGORY DEBUG: عام
+2026-05-14 00:47:59,011 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:48:00,560 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_355.jpg "HTTP/2 200 OK"
+2026-05-14 00:48:02,836 INFO 
+🟢 NEW ARTICLE: الرئيس السوري يستقبل ثاني الزيودي ويبحثان فرص الشراكة لدعم جهود التعافي الاقتصادي في سوريا
+2026-05-14 00:48:02,836 INFO CATEGORY DEBUG: عام
+2026-05-14 00:48:02,836 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:48:03,923 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_356.jpg "HTTP/2 200 OK"
+2026-05-14 00:48:06,151 INFO 
+🟢 NEW ARTICLE: رئيس البرلمان العربي يدين اختطاف ناقلة نفط على متنها عدد من البحارة المصريين
+2026-05-14 00:48:06,151 INFO CATEGORY DEBUG: عام
+2026-05-14 00:48:06,151 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:48:07,231 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_357.jpg "HTTP/2 200 OK"
+2026-05-14 00:48:09,559 INFO 
+🟢 NEW ARTICLE: النمسا.. تسارع وتيرة التحول الرقمي في القطاع القانوني
+2026-05-14 00:48:09,559 INFO CATEGORY DEBUG: اجتماعية
+2026-05-14 00:48:09,559 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:48:10,592 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_358.jpg "HTTP/2 200 OK"
+2026-05-14 00:48:12,115 INFO PRIORITY POST SENT: أدان خلاله الاعتداءات الإيرانية الإرهابية ضد الإمارات.. رئيس الدولة يتلقى اتصالاً هاتفياً من الرئيس المصري
+2026-05-14 00:48:12,969 INFO 
+🟢 NEW ARTICLE: النرويج تنضم لبرنامج دعم الصناعات الدفاعية الأوروبية
+2026-05-14 00:48:12,971 INFO CATEGORY DEBUG: عام
+2026-05-14 00:48:12,971 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:48:14,427 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_359.jpg "HTTP/2 200 OK"
+2026-05-14 00:48:16,815 INFO 
+🟢 NEW ARTICLE: تحطم طائرة تدريب أميركية ونجاة الطيارين
+2026-05-14 00:48:16,815 INFO CATEGORY DEBUG: سياسة
+2026-05-14 00:48:16,815 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:48:18,058 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_360.jpg "HTTP/2 200 OK"
+2026-05-14 00:48:20,363 INFO 
+🟢 NEW ARTICLE: «أديس 2026».. مدينة مصدر تستعرض مشروع «M19»
+2026-05-14 00:48:20,363 INFO CATEGORY DEBUG: اجتماعية
+2026-05-14 00:48:20,363 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:48:21,092 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_361.jpg "HTTP/2 200 OK"
+2026-05-14 00:48:23,256 INFO 
+🟢 NEW ARTICLE: «العين» لإدارة الأصول تبدأ أعمال البناء في «فورسيزونز برايفت ريزيدنسز أبوظبي»
+2026-05-14 00:48:23,256 INFO CATEGORY DEBUG: عام
+2026-05-14 00:48:23,256 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 00:48:24,024 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_362.jpg "HTTP/2 200 OK"
+2026-05-14 00:48:25,599 INFO ✅ Added 24 articles.
+2026-05-14 00:57:19,186 INFO PRIORITY POST SENT: هزاع بن زايد يزور محمد زيتون المهيري في منزله بمنطقة العين
+2026-05-14 00:57:53,305 INFO 🛑 Stopped manually
+2026-05-14 20:36:24,564 INFO 🚀 APP STARTED
+2026-05-14 20:36:24,565 INFO 📰 WAITING FOR NEWS...
+2026-05-14 20:36:24,567 INFO 🚀 Workers started
+2026-05-14 20:36:24,567 INFO 
+🔄 Checking for news... (20:36:24)
+2026-05-14 20:37:09,185 INFO 
+🟢 NEW ARTICLE: الإمارات تشارك في الاجتماع الـ 125 للجنة التعاون المالي والاقتصادي بدول التعاون
+2026-05-14 20:37:09,191 INFO CATEGORY DEBUG: عام
+2026-05-14 20:37:09,191 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 20:37:11,079 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_490.jpg "HTTP/2 200 OK"
+2026-05-14 20:37:12,823 INFO ✅ Added 1 articles.
+2026-05-14 20:37:18,586 INFO PRIORITY POST SENT: الإمارات تشارك في الاجتماع الـ 125 للجنة التعاون المالي والاقتصادي بدول التعاون
+2026-05-14 20:38:11,474 INFO 🛑 Stopped manually
+2026-05-14 20:49:31,701 INFO 🚀 APP STARTED
+2026-05-14 20:49:31,702 INFO 📰 WAITING FOR NEWS...
+2026-05-14 20:49:31,704 INFO 🚀 Workers started
+2026-05-14 20:49:31,704 INFO 
+🔄 Checking for news... (20:49:31)
+2026-05-14 20:50:14,289 INFO 
+🟢 NEW ARTICLE: «العربية للطيران» تحقق أرباحاً صافية قدرها 278 مليون درهم في الربع الأول
+2026-05-14 20:50:14,291 INFO CATEGORY DEBUG: اجتماعية
+2026-05-14 20:50:14,291 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 20:50:16,104 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_491.jpg "HTTP/2 200 OK"
+2026-05-14 20:50:18,433 INFO 
+🟢 NEW ARTICLE: جولة دي بي ورلد تفوز بجائزة أفضل حدث رياضي عالمي في الشرق الأوسط
+2026-05-14 20:50:18,433 INFO CATEGORY DEBUG: رياضة
+2026-05-14 20:50:18,433 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 20:50:19,935 INFO PRIORITY POST SENT: «العربية للطيران» تحقق أرباحاً صافية قدرها 278 مليون درهم في الربع الأول
+2026-05-14 20:50:20,066 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_492.jpg "HTTP/2 200 OK"
+2026-05-14 20:50:22,387 INFO 
+🟢 NEW ARTICLE: هيئة دعم الخدمات الأمنية في عجمان تطلق برنامج «الجاهزية للذكاء الاصطناعي وتنمية مهارات المستقبل»
+2026-05-14 20:50:22,387 INFO CATEGORY DEBUG: عام
+2026-05-14 20:50:22,387 INFO AVAILABLE KEYS: ['رياضة', 'سياسة', 'فن', 'اجتماعية', 'عام']
+2026-05-14 20:50:23,798 INFO HTTP Request: POST https://repafiiglsvnqtevlwyy.supabase.co/storage/v1/object/generated/news_493.jpg "HTTP/2 200 OK"
+2026-05-14 20:50:25,315 INFO ✅ Added 3 articles.
+2026-05-14 20:50:32,527 INFO 🛑 Stopped manually
